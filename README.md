@@ -52,8 +52,8 @@ fraud_anomaly_detection_app/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/fraud-anomaly-detection-app.git
-cd fraud-anomaly-detection-app
+git clone https://github.com/PrathamDodhiwala/anomaly-detection.git
+cd anomaly-detection
 ```
 
 ### 2️⃣ Install dependencies
